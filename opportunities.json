@@ -1,664 +1,7 @@
 {
-  "updated": "2026-12-02",
+  "updated": "2026-12-03",
   "source": "Données Québec / SEAO",
   "items": [
-    {
-      "id": "ocds-ec9k95-20002914",
-      "title": "Location de véhicules",
-      "buyer": "Centre d'acquisitions gouvernementales",
-      "region": "",
-      "sector": "Autres",
-      "deadline": "2026-12-02",
-      "url": ""
-    },
-    {
-      "id": "ocds-ec9k95-20154821",
-      "title": "ACQUISITION D'UNE SOLUTION DE GESTION DES EFFECTIFS",
-      "buyer": "Corporation d'urgences-santé",
-      "region": "",
-      "sector": "Autres",
-      "deadline": "2026-12-02",
-      "url": ""
-    },
-    {
-      "id": "ocds-ec9k95-20169296",
-      "title": "2513-25-0905 - Travaux d’élargissement et ajout d’une voie réservée sur l’autoroute 10, directions Est et Ouest, échangeur de l’autoroute.30 et l’échangeur de l’autoroute 35 et le réaménagement de bretelles des autoroutes 10 et 35 (CMM)",
-      "buyer": "Ministère des Transports et de la Mobilité durable (Direction générale de la gestion contractuelle)",
-      "region": "",
-      "sector": "Construction",
-      "deadline": "2026-12-02",
-      "url": ""
-    },
-    {
-      "id": "ocds-ec9k95-20170202",
-      "title": "19-008 – HRV – Projet du Nouveau VIC de l’Université McGill Lot 0920 :  Systèmes intérieurs des pavillons A, E, L et N",
-      "buyer": "Université McGill",
-      "region": "",
-      "sector": "Autres",
-      "deadline": "2026-12-02",
-      "url": ""
-    },
-    {
-      "id": "ocds-ec9k95-20175938",
-      "title": "Vente d'un immeuble sise au 5445, rue De Lorimier, Montréal",
-      "buyer": "SQI-​Direction générale de l'évaluation et des transactions immobilières",
-      "region": "",
-      "sector": "Autres",
-      "deadline": "2026-12-02",
-      "url": ""
-    },
-    {
-      "id": "ocds-ec9k95-20176686",
-      "title": "Réparation générale de l'enveloppe des bâtiments au 3408 à 3422, rue Adam à Montréal",
-      "buyer": "Société d'habitation et de développement de Montréal",
-      "region": "",
-      "sector": "Construction",
-      "deadline": "2026-12-02",
-      "url": ""
-    },
-    {
-      "id": "ocds-ec9k95-20176785",
-      "title": "Échographe intermédiaire interventionnel",
-      "buyer": "Santé Québec - CHU de Québec - Université Laval ",
-      "region": "",
-      "sector": "Autres",
-      "deadline": "2026-12-02",
-      "url": ""
-    },
-    {
-      "id": "ocds-ec9k95-20177161",
-      "title": "Acquisition d'un module automatique de perforation de documents",
-      "buyer": "Revenu Québec",
-      "region": "",
-      "sector": "Autres",
-      "deadline": "2026-12-02",
-      "url": ""
-    },
-    {
-      "id": "ocds-ec9k95-20177327",
-      "title": "Réfection de l'enveloppe extérieure et travaux connexes à l'École du Soleil-Levant de Latulipe",
-      "buyer": "Centre de services scolaire du Lac-Témiscamingue",
-      "region": "",
-      "sector": "Construction",
-      "deadline": "2026-12-02",
-      "url": ""
-    },
-    {
-      "id": "ocds-ec9k95-20177348",
-      "title": "Acquisition d'une solution infonuagique pour la gestion des horaires de garde",
-      "buyer": "Santé Québec - CHU de Québec - Université Laval ",
-      "region": "",
-      "sector": "Autres",
-      "deadline": "2026-12-02",
-      "url": ""
-    },
-    {
-      "id": "ocds-ec9k95-20177449",
-      "title": "Acquisition d’équipements de stockage de type SAN et NAS pour le ministère de la Cybersécurité et du Numérique",
-      "buyer": "Ministère de la Cybersécurité et du Numérique - Direction générale des services contractuels",
-      "region": "",
-      "sector": "Autres",
-      "deadline": "2026-12-02",
-      "url": ""
-    },
-    {
-      "id": "ocds-ec9k95-20178078",
-      "title": "Mise à niveau de l’Hôtel de Ville de Beauharnois",
-      "buyer": "Ville de Beauharnois",
-      "region": "",
-      "sector": "Autres",
-      "deadline": "2026-12-02",
-      "url": ""
-    },
-    {
-      "id": "ocds-ec9k95-20178277",
-      "title": "SERVICES DE VIDANGE ET DE REMPLISSAGE DES BASSINS DE NETTOYAGE",
-      "buyer": "Société de transport de Laval",
-      "region": "",
-      "sector": "Services",
-      "deadline": "2026-12-02",
-      "url": ""
-    },
-    {
-      "id": "ocds-ec9k95-20179117",
-      "title": "Mise à niveau du système d’alarme incendie et installation de gicleurs | École primaire Monseigneur-Gilles-Gervais",
-      "buyer": "Centre de services scolaire des Patriotes",
-      "region": "",
-      "sector": "Autres",
-      "deadline": "2026-12-02",
-      "url": ""
-    },
-    {
-      "id": "ocds-ec9k95-20179169",
-      "title": "CONTRAT CONST. RENOVATION UNITES 2A, 3A, 4A CHRL",
-      "buyer": "Santé Québec Montérégie-Est",
-      "region": "",
-      "sector": "Autres",
-      "deadline": "2026-12-02",
-      "url": ""
-    },
-    {
-      "id": "ocds-ec9k95-20179179",
-      "title": "Remplacement de systèmes de cloche d'appel - Multi-sites",
-      "buyer": "Santé Québec Nord-de-l'Île-de-Montréal – Universitaire",
-      "region": "",
-      "sector": "Autres",
-      "deadline": "2026-12-02",
-      "url": ""
-    },
-    {
-      "id": "ocds-ec9k95-20179210",
-      "title": "Remplacement des chambres froides et congelées à l'hôpital d'Alma",
-      "buyer": "Santé Québec Saguenay–Lac-Saint-Jean – Universitaire",
-      "region": "",
-      "sector": "Autres",
-      "deadline": "2026-12-02",
-      "url": ""
-    },
-    {
-      "id": "ocds-ec9k95-20179275",
-      "title": "Audit des états financiers de la Société québécoise d'information juridique pour les exercices financiers clos les 31 mars 2027, 2028, 2029, 2030 et 2031",
-      "buyer": "Vérificateur général du Québec",
-      "region": "",
-      "sector": "Autres",
-      "deadline": "2026-12-02",
-      "url": ""
-    },
-    {
-      "id": "ocds-ec9k95-20179346",
-      "title": "Travaux de construction d’un immeuble résidentiel de 72 logements au 4800, 2e Avenue, Montréal (site Solotech)",
-      "buyer": "Société d'habitation et de développement de Montréal",
-      "region": "",
-      "sector": "Construction",
-      "deadline": "2026-12-02",
-      "url": ""
-    },
-    {
-      "id": "ocds-ec9k95-20179368",
-      "title": "8803-27-0002 – Travaux de remplacement des ponceaux 121690 et 159305 par technique sans tranchée sur l’A-15 à Prévost (Laurentides)",
-      "buyer": "Ministère des Transports et de la Mobilité durable (Direction générale de la gestion contractuelle)",
-      "region": "",
-      "sector": "Construction",
-      "deadline": "2026-12-02",
-      "url": ""
-    },
-    {
-      "id": "ocds-ec9k95-20179501",
-      "title": "7009-25-0305 - Remplacement complet des luminaires au Sodium Haute Pression (SHP) par des luminaires au DEL sur le territoire des Centres de services de la Mauricie (Mauricie-Centre-du-Québec).",
-      "buyer": "Ministère des Transports et de la Mobilité durable (Direction générale de la gestion contractuelle)",
-      "region": "",
-      "sector": "Services",
-      "deadline": "2026-12-02",
-      "url": ""
-    },
-    {
-      "id": "ocds-ec9k95-20179527",
-      "title": "Travaux d'aménagement des rues Ernest-Anctil, des Pyrénées et des Équinoxes dans le secteur de Bois-Franc",
-      "buyer": "Ville de Montréal - Arrondissement Saint-Laurent.",
-      "region": "",
-      "sector": "Construction",
-      "deadline": "2026-12-02",
-      "url": ""
-    },
-    {
-      "id": "ocds-ec9k95-20179711",
-      "title": "ACQUISITION DE MOBILIER DE CHAMBRE EN MILIEU DE VIE : CENTRE D’HÉBERGEMENT DONALD BERMAN MAIMONIDES",
-      "buyer": "Santé Québec Centre-Ouest-de-l’Île-de-Montréal Universitaire",
-      "region": "",
-      "sector": "Autres",
-      "deadline": "2026-12-02",
-      "url": ""
-    },
-    {
-      "id": "ocds-ec9k95-20180267",
-      "title": "Remplacement de la verrière - Henri Bradet-",
-      "buyer": "Santé Québec Centre-Ouest-de-l’Île-de-Montréal Universitaire",
-      "region": "",
-      "sector": "Autres",
-      "deadline": "2026-12-02",
-      "url": ""
-    },
-    {
-      "id": "ocds-ec9k95-20180284",
-      "title": "Réfection de la gare patrimoniale",
-      "buyer": "Ville de Saint-Pascal",
-      "region": "",
-      "sector": "Autres",
-      "deadline": "2026-12-02",
-      "url": ""
-    },
-    {
-      "id": "ocds-ec9k95-20180297",
-      "title": "9102-25-NB03 - Contrats à exécution sur demande pour le nolisement d’avions pour le transport de passagers et de marchandises (Direction générale du service aérien gouvernemental).",
-      "buyer": "Ministère des Transports et de la Mobilité durable (Direction générale de la gestion contractuelle)",
-      "region": "",
-      "sector": "Services",
-      "deadline": "2026-12-02",
-      "url": ""
-    },
-    {
-      "id": "ocds-ec9k95-20180303",
-      "title": "Assainissement des systèmes de chauffage, ventilation et air climatisé (CVAC) - 8 établissements",
-      "buyer": "Centre de services scolaire de Laval.",
-      "region": "",
-      "sector": "Autres",
-      "deadline": "2026-12-02",
-      "url": ""
-    },
-    {
-      "id": "ocds-ec9k95-20180641",
-      "title": "Construction d'un nouveau garage municipal",
-      "buyer": "Municipalité de Saint-Casimir.",
-      "region": "",
-      "sector": "Construction",
-      "deadline": "2026-12-02",
-      "url": ""
-    },
-    {
-      "id": "ocds-ec9k95-20180671",
-      "title": "Solution de diagnostic réseau par capture de paquets",
-      "buyer": "Revenu Québec",
-      "region": "",
-      "sector": "Autres",
-      "deadline": "2026-12-02",
-      "url": ""
-    },
-    {
-      "id": "ocds-ec9k95-20180744",
-      "title": "Procédure ouverte (appel d’offres public) aux fins de l’attribution d’un contrat de construction dans le cadre des travaux d’agrandissement des ateliers municipaux",
-      "buyer": "Ville de Saint-Lazare.",
-      "region": "",
-      "sector": "Construction",
-      "deadline": "2026-12-02",
-      "url": ""
-    },
-    {
-      "id": "ocds-ec9k95-20180760",
-      "title": "Ajout d'une conduite d'égout sanitaire sur la rue Hill",
-      "buyer": "Ville de Thurso",
-      "region": "",
-      "sector": "Autres",
-      "deadline": "2026-12-02",
-      "url": ""
-    },
-    {
-      "id": "ocds-ec9k95-20180774",
-      "title": "Location du bloc opératoire privé CMS",
-      "buyer": "Santé Québec Estrie - Centre hospitalier universitaire de Sherbrooke",
-      "region": "",
-      "sector": "Autres",
-      "deadline": "2026-12-02",
-      "url": ""
-    },
-    {
-      "id": "ocds-ec9k95-20180802",
-      "title": "Cohesity (Veritas)",
-      "buyer": "Université McGill",
-      "region": "",
-      "sector": "Autres",
-      "deadline": "2026-12-02",
-      "url": ""
-    },
-    {
-      "id": "ocds-ec9k95-20180841",
-      "title": "Ajout d'une prise extérieure pour génératrice mobile",
-      "buyer": "Santé Québec Saguenay–Lac-Saint-Jean – Universitaire",
-      "region": "",
-      "sector": "Autres",
-      "deadline": "2026-12-02",
-      "url": ""
-    },
-    {
-      "id": "ocds-ec9k95-20181048",
-      "title": "Support sur des équipements réseaux et acquisitions",
-      "buyer": "Santé Québec Estrie - Centre hospitalier universitaire de Sherbrooke",
-      "region": "",
-      "sector": "Autres",
-      "deadline": "2026-12-02",
-      "url": ""
-    },
-    {
-      "id": "ocds-ec9k95-20181261",
-      "title": "APPEL DE SERVICES PROFESSIONNELS EN ARCHITECTURE POUR LA CONSTRUCTION D’UNE NOUVELLE ÉCOLE SECONDAIRE À SAINTE-CATHERINE-DE-LA-JACQUES-CARTIER",
-      "buyer": "Centre de services scolaires de la Capitale",
-      "region": "",
-      "sector": "Construction",
-      "deadline": "2026-12-02",
-      "url": ""
-    },
-    {
-      "id": "ocds-ec9k95-20181271",
-      "title": "Appel de services professionnels en électromécanique pour la construction d’une nouvelle école secondaire à Sainte-Catherine-de-la-Jacques-Cartier",
-      "buyer": "Centre de services scolaires de la Capitale",
-      "region": "",
-      "sector": "Construction",
-      "deadline": "2026-12-02",
-      "url": ""
-    },
-    {
-      "id": "ocds-ec9k95-20181287",
-      "title": "Appel de services professionnels en structure et civil pour la construction d’une nouvelle école secondaire à Sainte-Catherine-de-la-Jacques-Cartier",
-      "buyer": "Centre de services scolaires de la Capitale",
-      "region": "",
-      "sector": "Construction",
-      "deadline": "2026-12-02",
-      "url": ""
-    },
-    {
-      "id": "ocds-ec9k95-20181759",
-      "title": "Remplacement des systèmes de ventilation au Centre de formation professionnel des moulins",
-      "buyer": "Centre de services scolaire des Affluents",
-      "region": "",
-      "sector": "Autres",
-      "deadline": "2026-12-02",
-      "url": ""
-    },
-    {
-      "id": "ocds-ec9k95-20181912",
-      "title": "Contrat à exécution sur demande entrepreneurs généraux en maçonnerie",
-      "buyer": "Santé Québec Estrie - Centre hospitalier universitaire de Sherbrooke",
-      "region": "",
-      "sector": "Autres",
-      "deadline": "2026-12-02",
-      "url": ""
-    },
-    {
-      "id": "ocds-ec9k95-20182361",
-      "title": "Réfection du complexe sportif extérieur",
-      "buyer": "Ville de Dégelis .",
-      "region": "",
-      "sector": "Autres",
-      "deadline": "2026-12-02",
-      "url": ""
-    },
-    {
-      "id": "ocds-ec9k95-20182649",
-      "title": "Nettoyage et reprofilage des fonds de fossés et ponceaux sur le chemin Saint-Emmanuel",
-      "buyer": "Ville de Coteau-du-Lac",
-      "region": "",
-      "sector": "Autres",
-      "deadline": "2026-12-02",
-      "url": ""
-    },
-    {
-      "id": "ocds-ec9k95-20182783",
-      "title": "RESTAURATION PHASE 1 – CHÂTEAU NORTON / MUSÉE BEAULNE",
-      "buyer": "Ville de Coaticook.",
-      "region": "",
-      "sector": "Autres",
-      "deadline": "2026-12-02",
-      "url": ""
-    },
-    {
-      "id": "ocds-ec9k95-20182855",
-      "title": "Hall Rénover infrastructure électrique - Mandat Décontamination H00",
-      "buyer": "Universite Concordia - Facilities management",
-      "region": "",
-      "sector": "Électricité",
-      "deadline": "2026-12-02",
-      "url": ""
-    },
-    {
-      "id": "ocds-ec9k95-20182883",
-      "title": "Remplacement et modernisation de l’unité de ventilation des corridors, du système d’eau chaude domestique et du chauffage du garage au 5500, 6e avenue à Montréal",
-      "buyer": "Société d'habitation et de développement de Montréal",
-      "region": "",
-      "sector": "Autres",
-      "deadline": "2026-12-02",
-      "url": ""
-    },
-    {
-      "id": "ocds-ec9k95-20182971",
-      "title": "Préachat d'un système de réfrigération pour le Centre récréatif Aussant",
-      "buyer": "Ville de Saint-Joseph-de-Sorel",
-      "region": "",
-      "sector": "Autres",
-      "deadline": "2026-12-02",
-      "url": ""
-    },
-    {
-      "id": "ocds-ec9k95-20183260",
-      "title": "Camion articulé (tombereau)",
-      "buyer": "Centre de services scolaire des Hautes-Laurentides",
-      "region": "",
-      "sector": "Autres",
-      "deadline": "2026-12-02",
-      "url": ""
-    },
-    {
-      "id": "ocds-ec9k95-20183310",
-      "title": "Excavatrices",
-      "buyer": "Centre de services scolaire des Hautes-Laurentides",
-      "region": "",
-      "sector": "Autres",
-      "deadline": "2026-12-02",
-      "url": ""
-    },
-    {
-      "id": "ocds-ec9k95-20183350",
-      "title": "Bouteur",
-      "buyer": "Centre de services scolaire des Hautes-Laurentides",
-      "region": "",
-      "sector": "Autres",
-      "deadline": "2026-12-02",
-      "url": ""
-    },
-    {
-      "id": "ocds-ec9k95-20183357",
-      "title": "Niveleuse",
-      "buyer": "Centre de services scolaire des Hautes-Laurentides",
-      "region": "",
-      "sector": "Autres",
-      "deadline": "2026-12-02",
-      "url": ""
-    },
-    {
-      "id": "ocds-ec9k95-20183510",
-      "title": "Travaux de nivellement et de construction d'un nouveau terrain de soccer synthétique et d'un nouveau terrain de basketball au parc des Roseraies de l'Arrondissement d'Anjou.",
-      "buyer": "Ville de Montréal - Arrondissement d'Anjou",
-      "region": "",
-      "sector": "Construction",
-      "deadline": "2026-12-02",
-      "url": ""
-    },
-    {
-      "id": "ocds-ec9k95-20183845",
-      "title": "Fourniture de carburant Diesel clair",
-      "buyer": "Ville d'Acton Vale.",
-      "region": "",
-      "sector": "Autres",
-      "deadline": "2026-12-02",
-      "url": ""
-    },
-    {
-      "id": "ocds-ec9k95-20167447",
-      "title": "Réaménagement intérieur au 130, Route 138, Forestville (Québec) G0T 1E0",
-      "buyer": "SQI-Direction immobilière Saguenay-Lac-Saint-Jean, Côte-Nord",
-      "region": "",
-      "sector": "Autres",
-      "deadline": "2026-12-02",
-      "url": ""
-    },
-    {
-      "id": "ocds-ec9k95-20170514",
-      "title": "2513-23-HA01 Surveillance travaux d’élargissement et d’ajout d’une voie réservée sur l’A-10 en direction est et ouest et du réaménagement des bretelles entre les A-30 et A-35 en Montérégie",
-      "buyer": "Ministère des Transports et de la Mobilité durable (Direction générale de la gestion contractuelle)",
-      "region": "",
-      "sector": "Construction",
-      "deadline": "2026-12-02",
-      "url": ""
-    },
-    {
-      "id": "ocds-ec9k95-20174118",
-      "title": "Acquisition et installation d'équipements audiovisuels (Phase IV)- 2",
-      "buyer": "Société de transport de Laval",
-      "region": "",
-      "sector": "Autres",
-      "deadline": "2026-12-02",
-      "url": ""
-    },
-    {
-      "id": "ocds-ec9k95-20177542",
-      "title": "Réfection de la toiture des bassins A-5, A-6, A-7, A-9, A-11, F-5 et F-6",
-      "buyer": "Centre de services scolaire du Val-des-Cerfs.",
-      "region": "",
-      "sector": "Autres",
-      "deadline": "2026-12-02",
-      "url": ""
-    },
-    {
-      "id": "ocds-ec9k95-20178563",
-      "title": "Acquisition de produits d’entretien des surfaces",
-      "buyer": "Centre de services scolaire Marguerite-Bourgeoys",
-      "region": "",
-      "sector": "Autres",
-      "deadline": "2026-12-02",
-      "url": ""
-    },
-    {
-      "id": "ocds-ec9k95-20179194",
-      "title": "Système d'élimination hystéroscopique de tissus",
-      "buyer": "Santé Québec Montérégie-Est",
-      "region": "",
-      "sector": "Autres",
-      "deadline": "2026-12-02",
-      "url": ""
-    },
-    {
-      "id": "ocds-ec9k95-20179800",
-      "title": "REMPLACEMENT DE TROIS RÉSERVOIRS DIESEL - CESSION DE MARCHÉ-HOPITAL HONORÉ-MERCIER",
-      "buyer": "Santé Québec Montérégie-Est",
-      "region": "",
-      "sector": "Autres",
-      "deadline": "2026-12-02",
-      "url": ""
-    },
-    {
-      "id": "ocds-ec9k95-20179888",
-      "title": "Lavage de vitres - 2 lots",
-      "buyer": "Centre de services scolaire de Montréal / BDA",
-      "region": "",
-      "sector": "Autres",
-      "deadline": "2026-12-02",
-      "url": ""
-    },
-    {
-      "id": "ocds-ec9k95-20180497",
-      "title": "9001-27-1004 - Revêtement de chaussée en enrobé, enlèvement et disposition d’un enrobé, marquage de moyenne durée et gestion de la circulation et signalisation des travaux (Sherbrooke)",
-      "buyer": "Ministère des Transports et de la Mobilité durable (Direction générale de la gestion contractuelle)",
-      "region": "",
-      "sector": "Construction",
-      "deadline": "2026-12-02",
-      "url": ""
-    },
-    {
-      "id": "ocds-ec9k95-20181766",
-      "title": "Service de signaleurs",
-      "buyer": "Ville de Québec",
-      "region": "",
-      "sector": "Services",
-      "deadline": "2026-12-02",
-      "url": ""
-    },
-    {
-      "id": "ocds-ec9k95-20182241",
-      "title": "Entretien, inspection, certification et réparation de compresseurs d'air respirable",
-      "buyer": "Ville de Gatineau.",
-      "region": "",
-      "sector": "Autres",
-      "deadline": "2026-12-02",
-      "url": ""
-    },
-    {
-      "id": "ocds-ec9k95-20183322",
-      "title": "Fourniture et livraison de radars pédagogiques et d'accessoires connexes",
-      "buyer": "Ville de Lévis.",
-      "region": "",
-      "sector": "Autres",
-      "deadline": "2026-12-02",
-      "url": ""
-    },
-    {
-      "id": "ocds-ec9k95-20180535",
-      "title": "9001-27-1006 Enrobé, enlèvement d’amiante et marquage sur la route 161 (Stornoway)",
-      "buyer": "Ministère des Transports et de la Mobilité durable (Direction générale de la gestion contractuelle)",
-      "region": "",
-      "sector": "Autres",
-      "deadline": "2026-12-02",
-      "url": ""
-    },
-    {
-      "id": "ocds-ec9k95-20180591",
-      "title": "Services d'installation et acquisition de fournitures de câblage réseau",
-      "buyer": "Santé Québec Mauricie-et-Centre-du-Québec – Universitaire",
-      "region": "",
-      "sector": "Services",
-      "deadline": "2026-12-02",
-      "url": ""
-    },
-    {
-      "id": "ocds-ec9k95-20180627",
-      "title": "8611-27-PZ01 - Balayage des routes sur tout le territoire du Centre de services de Saint-Jean-sur-Richelieu (Montérégie)",
-      "buyer": "Ministère des Transports et de la Mobilité durable (Direction générale de la gestion contractuelle)",
-      "region": "",
-      "sector": "Services",
-      "deadline": "2026-12-02",
-      "url": ""
-    },
-    {
-      "id": "ocds-ec9k95-20180745",
-      "title": "7184-26-NL02 - Location d'un camion pour le déneigement et le déglaçage avec opérateur sur diverses routes (Capitale-Nationale).",
-      "buyer": "Ministère des Transports et de la Mobilité durable (Direction générale de la gestion contractuelle)",
-      "region": "",
-      "sector": "Autres",
-      "deadline": "2026-12-02",
-      "url": ""
-    },
-    {
-      "id": "ocds-ec9k95-20180789",
-      "title": "Services professionnels en évaluation foncière",
-      "buyer": "MRC du Rocher Percé",
-      "region": "",
-      "sector": "Services",
-      "deadline": "2026-12-02",
-      "url": ""
-    },
-    {
-      "id": "ocds-ec9k95-20180941",
-      "title": "Contrôles environnemental- Pharmacie, Laboratoire et autre zones contrôlées",
-      "buyer": "Santé Québec Estrie - Centre hospitalier universitaire de Sherbrooke",
-      "region": "",
-      "sector": "Autres",
-      "deadline": "2026-12-02",
-      "url": ""
-    },
-    {
-      "id": "ocds-ec9k95-20181257",
-      "title": "Acquisition et renouvellement d'abonnements Adobe Cloud Entreprise 2027",
-      "buyer": "Ville de Québec",
-      "region": "",
-      "sector": "Autres",
-      "deadline": "2026-12-02",
-      "url": ""
-    },
-    {
-      "id": "ocds-ec9k95-20181422",
-      "title": "Services professionnels en gestion de projets de construction",
-      "buyer": "Université du Québec de l'Abitibi-Témiscamingue (UQAT)",
-      "region": "",
-      "sector": "Construction",
-      "deadline": "2026-12-02",
-      "url": ""
-    },
-    {
-      "id": "ocds-ec9k95-20180446",
-      "title": "FOURNITURE DE LUBRIFIANTS ET FLUIDES DE REFROIDISSEMENT POUR LOCOMOTIVES",
-      "buyer": "Réseau de Transport Métropolitain (EXO)",
-      "region": "",
-      "sector": "Autres",
-      "deadline": "2026-12-02",
-      "url": ""
-    },
     {
       "id": "ocds-ec9k95-20116426",
       "title": "IMPLANTS POUR LA CHIRURGIE ORTHOPÉDIQUE - TRAUMA",
@@ -2262,6 +1605,15 @@
       "url": ""
     },
     {
+      "id": "ocds-ec9k95-20180284",
+      "title": "Réfection de la gare patrimoniale",
+      "buyer": "Ville de Saint-Pascal",
+      "region": "",
+      "sector": "Autres",
+      "deadline": "2026-12-04",
+      "url": ""
+    },
+    {
       "id": "ocds-ec9k95-20180354",
       "title": "Acquisition d'appareils respiratoires et parties faciales - IPIQ",
       "buyer": "Centre de services scolaire de Laval.",
@@ -2357,6 +1709,24 @@
       "buyer": "Centre de services scolaire des Affluents",
       "region": "",
       "sector": "Électricité",
+      "deadline": "2026-12-04",
+      "url": ""
+    },
+    {
+      "id": "ocds-ec9k95-20181759",
+      "title": "Remplacement des systèmes de ventilation au Centre de formation professionnel des moulins",
+      "buyer": "Centre de services scolaire des Affluents",
+      "region": "",
+      "sector": "Autres",
+      "deadline": "2026-12-04",
+      "url": ""
+    },
+    {
+      "id": "ocds-ec9k95-20181912",
+      "title": "Contrat à exécution sur demande entrepreneurs généraux en maçonnerie",
+      "buyer": "Santé Québec Estrie - Centre hospitalier universitaire de Sherbrooke",
+      "region": "",
+      "sector": "Autres",
       "deadline": "2026-12-04",
       "url": ""
     },
@@ -2748,6 +2118,15 @@
       "url": ""
     },
     {
+      "id": "ocds-ec9k95-20179169",
+      "title": "CONTRAT CONST. RENOVATION UNITES 2A, 3A, 4A CHRL",
+      "buyer": "Santé Québec Montérégie-Est",
+      "region": "",
+      "sector": "Autres",
+      "deadline": "2026-12-07",
+      "url": ""
+    },
+    {
       "id": "ocds-ec9k95-20179267",
       "title": "Services HVAC / CVCA et réfrigération",
       "buyer": "Centre de Santé Inuulitsivik.",
@@ -3086,6 +2465,15 @@
       "buyer": "Ville de Québec",
       "region": "",
       "sector": "Services",
+      "deadline": "2026-12-07",
+      "url": ""
+    },
+    {
+      "id": "ocds-ec9k95-20182855",
+      "title": "Hall Rénover infrastructure électrique - Mandat Décontamination H00",
+      "buyer": "Universite Concordia - Facilities management",
+      "region": "",
+      "sector": "Électricité",
       "deadline": "2026-12-07",
       "url": ""
     },
@@ -3864,6 +3252,15 @@
       "url": ""
     },
     {
+      "id": "ocds-ec9k95-20177449",
+      "title": "Acquisition d’équipements de stockage de type SAN et NAS pour le ministère de la Cybersécurité et du Numérique",
+      "buyer": "Ministère de la Cybersécurité et du Numérique - Direction générale des services contractuels",
+      "region": "",
+      "sector": "Autres",
+      "deadline": "2026-12-08",
+      "url": ""
+    },
+    {
       "id": "ocds-ec9k95-20177569",
       "title": "Réparation de la toiture en pente au complexe multisport",
       "buyer": "Ville de Saint-Eustache.",
@@ -3945,6 +3342,15 @@
       "url": ""
     },
     {
+      "id": "ocds-ec9k95-20179117",
+      "title": "Mise à niveau du système d’alarme incendie et installation de gicleurs | École primaire Monseigneur-Gilles-Gervais",
+      "buyer": "Centre de services scolaire des Patriotes",
+      "region": "",
+      "sector": "Autres",
+      "deadline": "2026-12-08",
+      "url": ""
+    },
+    {
       "id": "ocds-ec9k95-20179196",
       "title": "Remplacement des colonnes de service articulées au bloc opératoire",
       "buyer": "Santé Québec - Centre-Sud-de-l’Île-de-Montréal Universitaire",
@@ -3968,6 +3374,15 @@
       "buyer": "Revenu Québec",
       "region": "",
       "sector": "Autres",
+      "deadline": "2026-12-08",
+      "url": ""
+    },
+    {
+      "id": "ocds-ec9k95-20179527",
+      "title": "Travaux d'aménagement des rues Ernest-Anctil, des Pyrénées et des Équinoxes dans le secteur de Bois-Franc",
+      "buyer": "Ville de Montréal - Arrondissement Saint-Laurent.",
+      "region": "",
+      "sector": "Construction",
       "deadline": "2026-12-08",
       "url": ""
     },
@@ -4656,6 +4071,15 @@
       "url": ""
     },
     {
+      "id": "ocds-ec9k95-20169296",
+      "title": "2513-25-0905 - Travaux d’élargissement et ajout d’une voie réservée sur l’autoroute 10, directions Est et Ouest, échangeur de l’autoroute.30 et l’échangeur de l’autoroute 35 et le réaménagement de bretelles des autoroutes 10 et 35 (CMM)",
+      "buyer": "Ministère des Transports et de la Mobilité durable (Direction générale de la gestion contractuelle)",
+      "region": "",
+      "sector": "Construction",
+      "deadline": "2026-12-09",
+      "url": ""
+    },
+    {
       "id": "ocds-ec9k95-20173701",
       "title": "Appel d'offres Médicaments - Provincial",
       "buyer": "Centre d'acquisitions gouvernementales",
@@ -4674,9 +4098,36 @@
       "url": ""
     },
     {
+      "id": "ocds-ec9k95-20176785",
+      "title": "Échographe intermédiaire interventionnel",
+      "buyer": "Santé Québec - CHU de Québec - Université Laval ",
+      "region": "",
+      "sector": "Autres",
+      "deadline": "2026-12-09",
+      "url": ""
+    },
+    {
       "id": "ocds-ec9k95-20177462",
       "title": "286 017 130 - École Coeur-Immaculé-de-Marie - Rénovation des fondations et du vide sanitaire",
       "buyer": "Centre de services scolaire de Montréal / BDA",
+      "region": "",
+      "sector": "Construction",
+      "deadline": "2026-12-09",
+      "url": ""
+    },
+    {
+      "id": "ocds-ec9k95-20178078",
+      "title": "Mise à niveau de l’Hôtel de Ville de Beauharnois",
+      "buyer": "Ville de Beauharnois",
+      "region": "",
+      "sector": "Autres",
+      "deadline": "2026-12-09",
+      "url": ""
+    },
+    {
+      "id": "ocds-ec9k95-20179346",
+      "title": "Travaux de construction d’un immeuble résidentiel de 72 logements au 4800, 2e Avenue, Montréal (site Solotech)",
+      "buyer": "Société d'habitation et de développement de Montréal",
       "region": "",
       "sector": "Construction",
       "deadline": "2026-12-09",
@@ -4710,6 +4161,15 @@
       "url": ""
     },
     {
+      "id": "ocds-ec9k95-20180267",
+      "title": "Remplacement de la verrière - Henri Bradet-",
+      "buyer": "Santé Québec Centre-Ouest-de-l’Île-de-Montréal Universitaire",
+      "region": "",
+      "sector": "Autres",
+      "deadline": "2026-12-09",
+      "url": ""
+    },
+    {
       "id": "ocds-ec9k95-20180340",
       "title": "Mammographe",
       "buyer": "Centre d'acquisitions gouvernementales",
@@ -4719,11 +4179,47 @@
       "url": ""
     },
     {
+      "id": "ocds-ec9k95-20180744",
+      "title": "Procédure ouverte (appel d’offres public) aux fins de l’attribution d’un contrat de construction dans le cadre des travaux d’agrandissement des ateliers municipaux",
+      "buyer": "Ville de Saint-Lazare.",
+      "region": "",
+      "sector": "Construction",
+      "deadline": "2026-12-09",
+      "url": ""
+    },
+    {
       "id": "ocds-ec9k95-20180883",
       "title": "Acquisition d'un transformateur 25 kV",
       "buyer": "Ville de Québec",
       "region": "",
       "sector": "Autres",
+      "deadline": "2026-12-09",
+      "url": ""
+    },
+    {
+      "id": "ocds-ec9k95-20181261",
+      "title": "APPEL DE SERVICES PROFESSIONNELS EN ARCHITECTURE POUR LA CONSTRUCTION D’UNE NOUVELLE ÉCOLE SECONDAIRE À SAINTE-CATHERINE-DE-LA-JACQUES-CARTIER",
+      "buyer": "Centre de services scolaires de la Capitale",
+      "region": "",
+      "sector": "Construction",
+      "deadline": "2026-12-09",
+      "url": ""
+    },
+    {
+      "id": "ocds-ec9k95-20181271",
+      "title": "Appel de services professionnels en électromécanique pour la construction d’une nouvelle école secondaire à Sainte-Catherine-de-la-Jacques-Cartier",
+      "buyer": "Centre de services scolaires de la Capitale",
+      "region": "",
+      "sector": "Construction",
+      "deadline": "2026-12-09",
+      "url": ""
+    },
+    {
+      "id": "ocds-ec9k95-20181287",
+      "title": "Appel de services professionnels en structure et civil pour la construction d’une nouvelle école secondaire à Sainte-Catherine-de-la-Jacques-Cartier",
+      "buyer": "Centre de services scolaires de la Capitale",
+      "region": "",
+      "sector": "Construction",
       "deadline": "2026-12-09",
       "url": ""
     },
@@ -4776,6 +4272,15 @@
       "id": "ocds-ec9k95-20182719",
       "title": "OHN 2026-52 KAQ",
       "buyer": "Nunavik Housing Bureau | Office d'Habitation du Nunavik",
+      "region": "",
+      "sector": "Autres",
+      "deadline": "2026-12-09",
+      "url": ""
+    },
+    {
+      "id": "ocds-ec9k95-20182783",
+      "title": "RESTAURATION PHASE 1 – CHÂTEAU NORTON / MUSÉE BEAULNE",
+      "buyer": "Ville de Coaticook.",
       "region": "",
       "sector": "Autres",
       "deadline": "2026-12-09",
@@ -5514,6 +5019,24 @@
       "id": "ocds-ec9k95-20183248",
       "title": "Réfection d'enveloppe et équipements électromécaniques",
       "buyer": "Centre de services scolaire de Kamouraska - Rivière-du-Loup",
+      "region": "",
+      "sector": "Autres",
+      "deadline": "2026-12-10",
+      "url": ""
+    },
+    {
+      "id": "ocds-ec9k95-20183260",
+      "title": "Camion articulé (tombereau)",
+      "buyer": "Centre de services scolaire des Hautes-Laurentides",
+      "region": "",
+      "sector": "Autres",
+      "deadline": "2026-12-10",
+      "url": ""
+    },
+    {
+      "id": "ocds-ec9k95-20183310",
+      "title": "Excavatrices",
+      "buyer": "Centre de services scolaire des Hautes-Laurentides",
       "region": "",
       "sector": "Autres",
       "deadline": "2026-12-10",
@@ -7095,6 +6618,15 @@
       "url": ""
     },
     {
+      "id": "ocds-ec9k95-20179888",
+      "title": "Lavage de vitres - 2 lots",
+      "buyer": "Centre de services scolaire de Montréal / BDA",
+      "region": "",
+      "sector": "Autres",
+      "deadline": "2026-12-14",
+      "url": ""
+    },
+    {
       "id": "ocds-ec9k95-20181170",
       "title": "VÊTEMENTS DE PROTECTION",
       "buyer": "Ville de Saguenay",
@@ -7370,6 +6902,15 @@
       "buyer": "Ville de Saint-Bruno-de-Montarville",
       "region": "",
       "sector": "Construction",
+      "deadline": "2026-12-15",
+      "url": ""
+    },
+    {
+      "id": "ocds-ec9k95-20180760",
+      "title": "Ajout d'une conduite d'égout sanitaire sur la rue Hill",
+      "buyer": "Ville de Thurso",
+      "region": "",
+      "sector": "Autres",
       "deadline": "2026-12-15",
       "url": ""
     },
@@ -8160,6 +7701,15 @@
       "id": "ocds-ec9k95-20186744",
       "title": "Ajout de deux groupes de pompes de surpression pour le réseau d’eau potable - Hôpital de LaSalle",
       "buyer": "Santé Québec Ouest de l'ile de Montréal-Universitaire",
+      "region": "",
+      "sector": "Autres",
+      "deadline": "2026-12-16",
+      "url": ""
+    },
+    {
+      "id": "ocds-ec9k95-20170202",
+      "title": "19-008 – HRV – Projet du Nouveau VIC de l’Université McGill Lot 0920 :  Systèmes intérieurs des pavillons A, E, L et N",
+      "buyer": "Université McGill",
       "region": "",
       "sector": "Autres",
       "deadline": "2026-12-16",
