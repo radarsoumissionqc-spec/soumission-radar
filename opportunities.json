@@ -1,439 +1,7 @@
 {
-  "updated": "2026-12-21",
+  "updated": "2026-12-22",
   "source": "Données Québec / SEAO",
   "items": [
-    {
-      "id": "ocds-ec9k95-20160511",
-      "title": "VIANDES DIVERSES",
-      "buyer": "Centre d'acquisitions gouvernementales",
-      "region": "",
-      "sector": "Autres",
-      "deadline": "2026-12-21",
-      "url": ""
-    },
-    {
-      "id": "ocds-ec9k95-20174354",
-      "title": "Services d'entretien ménager et de conciergerie des bâtiments municipaux",
-      "buyer": "Ville de Saint-Jean-sur-Richelieu.",
-      "region": "",
-      "sector": "Construction",
-      "deadline": "2026-12-21",
-      "url": ""
-    },
-    {
-      "id": "ocds-ec9k95-20180104",
-      "title": "PRODUITS LAITIERS",
-      "buyer": "Centre d'acquisitions gouvernementales",
-      "region": "",
-      "sector": "Autres",
-      "deadline": "2026-12-21",
-      "url": ""
-    },
-    {
-      "id": "ocds-ec9k95-20180883",
-      "title": "Acquisition d'un transformateur 25 kV",
-      "buyer": "Ville de Québec",
-      "region": "",
-      "sector": "Autres",
-      "deadline": "2026-12-21",
-      "url": ""
-    },
-    {
-      "id": "ocds-ec9k95-20183074",
-      "title": "Acquisition et travaux d'installation de garde-corps à divers ouvrages d'assainissement",
-      "buyer": "Ville de Saint-Jean-sur-Richelieu.",
-      "region": "",
-      "sector": "Construction",
-      "deadline": "2026-12-21",
-      "url": ""
-    },
-    {
-      "id": "ocds-ec9k95-20183815",
-      "title": "Informatisation des soins à domicile",
-      "buyer": "Santé Québec Bas-Saint-Laurent",
-      "region": "",
-      "sector": "Autres",
-      "deadline": "2026-12-21",
-      "url": ""
-    },
-    {
-      "id": "ocds-ec9k95-20183872",
-      "title": "Mobilier de chambre en CHSLD",
-      "buyer": "Santé Québec Bas-Saint-Laurent",
-      "region": "",
-      "sector": "Autres",
-      "deadline": "2026-12-21",
-      "url": ""
-    },
-    {
-      "id": "ocds-ec9k95-20184147",
-      "title": "Acquisition et installation d’étagères d’entreposage, palettiers et cabinets avec comptoirs.",
-      "buyer": "Société de transport de Laval",
-      "region": "",
-      "sector": "Autres",
-      "deadline": "2026-12-21",
-      "url": ""
-    },
-    {
-      "id": "ocds-ec9k95-20184440",
-      "title": "Cellule de criblage à haut contenu/high content screening work cell",
-      "buyer": "Université McGill",
-      "region": "",
-      "sector": "Autres",
-      "deadline": "2026-12-21",
-      "url": ""
-    },
-    {
-      "id": "ocds-ec9k95-20184865",
-      "title": "Services professionnels en ingénierie – Aménagement de corridors cyclopédestres, de trottoirs et de pavage",
-      "buyer": "Ville de Rivière-du-Loup.",
-      "region": "",
-      "sector": "Services",
-      "deadline": "2026-12-21",
-      "url": ""
-    },
-    {
-      "id": "ocds-ec9k95-20184899",
-      "title": "Système automatisé d’assemblage de fibres optiques/ Automated Fiber Attachment system",
-      "buyer": "Université McGill",
-      "region": "",
-      "sector": "Autres",
-      "deadline": "2026-12-21",
-      "url": ""
-    },
-    {
-      "id": "ocds-ec9k95-20184950",
-      "title": "Services professionnels pour le resurfaçage des rues",
-      "buyer": "Ville  de Côte Saint-Luc",
-      "region": "",
-      "sector": "Services",
-      "deadline": "2026-12-21",
-      "url": ""
-    },
-    {
-      "id": "ocds-ec9k95-20184985",
-      "title": "Entretien ménager",
-      "buyer": "SQI-Direction immobilière Sud de Montréal",
-      "region": "",
-      "sector": "Autres",
-      "deadline": "2026-12-21",
-      "url": ""
-    },
-    {
-      "id": "ocds-ec9k95-20185520",
-      "title": "Acquisition d'un système de monitorage de l'intégrité des nerfs (NIM)",
-      "buyer": "Santé Québec - CHU Sainte-Justine",
-      "region": "",
-      "sector": "Autres",
-      "deadline": "2026-12-21",
-      "url": ""
-    },
-    {
-      "id": "ocds-ec9k95-20185625",
-      "title": "Consultant en développement des affaires",
-      "buyer": "Collège de Bois-de-Boulogne",
-      "region": "",
-      "sector": "Autres",
-      "deadline": "2026-12-21",
-      "url": ""
-    },
-    {
-      "id": "ocds-ec9k95-20185778",
-      "title": "Achat d'ameublement spécialisé pour le CRJDA Port Royal à Montréal",
-      "buyer": "Centre de santé Tulattavik de l'Ungava",
-      "region": "",
-      "sector": "Autres",
-      "deadline": "2026-12-21",
-      "url": ""
-    },
-    {
-      "id": "ocds-ec9k95-20186017",
-      "title": "Revue indépendantes passage de portes",
-      "buyer": "Hydro-Québec.",
-      "region": "",
-      "sector": "Autres",
-      "deadline": "2026-12-21",
-      "url": ""
-    },
-    {
-      "id": "ocds-ec9k95-20186019",
-      "title": "Fourniture de matériels, accessoires de levage et services connexes",
-      "buyer": "Hydro-Québec.",
-      "region": "",
-      "sector": "Services",
-      "deadline": "2026-12-21",
-      "url": ""
-    },
-    {
-      "id": "ocds-ec9k95-20186022",
-      "title": "Services de coaching, développement animation et facilitation des gestionnaires",
-      "buyer": "Hydro-Québec.",
-      "region": "",
-      "sector": "Services",
-      "deadline": "2026-12-21",
-      "url": ""
-    },
-    {
-      "id": "ocds-ec9k95-20186029",
-      "title": "CFP de Lévis_Aquisition d'équipements de soudage",
-      "buyer": "Centre de services scolaire des Navigateurs",
-      "region": "",
-      "sector": "Autres",
-      "deadline": "2026-12-21",
-      "url": ""
-    },
-    {
-      "id": "ocds-ec9k95-20186104",
-      "title": "Fourniture d'équipement de soudage et coupage pour un centre de formation professionnel",
-      "buyer": "Centre de services scolaire du Val-des-Cerfs.",
-      "region": "",
-      "sector": "Autres",
-      "deadline": "2026-12-21",
-      "url": ""
-    },
-    {
-      "id": "ocds-ec9k95-20186108",
-      "title": "Connectivité intersites",
-      "buyer": "Hydro-Québec.",
-      "region": "",
-      "sector": "Autres",
-      "deadline": "2026-12-21",
-      "url": ""
-    },
-    {
-      "id": "ocds-ec9k95-20186112",
-      "title": "ACQUISITION D'UN CAMION NACELLE",
-      "buyer": "Ville de Sainte-Agathe-des-Monts.",
-      "region": "",
-      "sector": "Autres",
-      "deadline": "2026-12-21",
-      "url": ""
-    },
-    {
-      "id": "ocds-ec9k95-20186179",
-      "title": "Achat d'un bateau d'excursion en mer",
-      "buyer": "Ville de Rimouski.",
-      "region": "",
-      "sector": "Autres",
-      "deadline": "2026-12-21",
-      "url": ""
-    },
-    {
-      "id": "ocds-ec9k95-20186583",
-      "title": "Viandes diverses",
-      "buyer": "Santé Québec - Institut universitaire de cardiologie et de pneumologie de Québec-Université Laval",
-      "region": "",
-      "sector": "Autres",
-      "deadline": "2026-12-21",
-      "url": ""
-    },
-    {
-      "id": "ocds-ec9k95-20186651",
-      "title": "Services professionnels d'une équipe multidisciplinaire visant l'élaboration d'un programme fonctionnel et technique pour le nouveau dépôt d'autobus",
-      "buyer": "Société de transport de Lévis",
-      "region": "",
-      "sector": "Services",
-      "deadline": "2026-12-21",
-      "url": ""
-    },
-    {
-      "id": "ocds-ec9k95-20187661",
-      "title": "Acquisition de licences en abonnement Netbackup",
-      "buyer": "Revenu Québec",
-      "region": "",
-      "sector": "Autres",
-      "deadline": "2026-12-21",
-      "url": ""
-    },
-    {
-      "id": "ocds-ec9k95-20187971",
-      "title": "Acquisition d'équipement de cuisine",
-      "buyer": "Centre de services scolaire des Chênes.",
-      "region": "",
-      "sector": "Autres",
-      "deadline": "2026-12-21",
-      "url": ""
-    },
-    {
-      "id": "ocds-ec9k95-20182066",
-      "title": "Regroupement d'achats municipal - Fourniture et livraison d'uniformes",
-      "buyer": "Ville de Saint-Jean-sur-Richelieu.",
-      "region": "",
-      "sector": "Autres",
-      "deadline": "2026-12-21",
-      "url": ""
-    },
-    {
-      "id": "ocds-ec9k95-20185885",
-      "title": "26-546 (MAG) Renouvellement et acquisition de licences ServiceNow",
-      "buyer": "Loto-Québec .",
-      "region": "",
-      "sector": "Services",
-      "deadline": "2026-12-21",
-      "url": ""
-    },
-    {
-      "id": "ocds-ec9k95-20186721",
-      "title": "Acquisition de camions châssis légers à cabine allongée",
-      "buyer": "Ville de Québec",
-      "region": "",
-      "sector": "Autres",
-      "deadline": "2026-12-21",
-      "url": ""
-    },
-    {
-      "id": "ocds-ec9k95-20188269",
-      "title": "Remplacement du système de clés",
-      "buyer": "CEGEP de La Pocatière",
-      "region": "",
-      "sector": "Autres",
-      "deadline": "2026-12-21",
-      "url": ""
-    },
-    {
-      "id": "ocds-ec9k95-20186830",
-      "title": "Appel d'offres public - produits pétroliers 2027 à 2031",
-      "buyer": "Municipalité de l'Islet",
-      "region": "",
-      "sector": "Autres",
-      "deadline": "2026-12-21",
-      "url": ""
-    },
-    {
-      "id": "ocds-ec9k95-20186917",
-      "title": "Solution de revue de presse électronique",
-      "buyer": "Ville de Gatineau.",
-      "region": "",
-      "sector": "Autres",
-      "deadline": "2026-12-21",
-      "url": ""
-    },
-    {
-      "id": "ocds-ec9k95-20186955",
-      "title": "Fourniture d’articles de serrurerie",
-      "buyer": "Ville de Québec",
-      "region": "",
-      "sector": "Autres",
-      "deadline": "2026-12-21",
-      "url": ""
-    },
-    {
-      "id": "ocds-ec9k95-20187095",
-      "title": "Acquisition d’un robot automatisé de manipulation de liquides pour la recherche – FCI",
-      "buyer": "Santé Québec - Institut universitaire de cardiologie et de pneumologie de Québec-Université Laval",
-      "region": "",
-      "sector": "Autres",
-      "deadline": "2026-12-21",
-      "url": ""
-    },
-    {
-      "id": "ocds-ec9k95-20187143",
-      "title": "Travaux de mise aux normes des conduites de drainage de toiture de la Centrale de traitement d’eau (CTE) - 2e demande",
-      "buyer": "Ville de Granby",
-      "region": "",
-      "sector": "Construction",
-      "deadline": "2026-12-21",
-      "url": ""
-    },
-    {
-      "id": "ocds-ec9k95-20187745",
-      "title": "Achat de 10 tours Microweily-Ty-1630S",
-      "buyer": "Centre de services scolaire de l'Énergie",
-      "region": "",
-      "sector": "Autres",
-      "deadline": "2026-12-21",
-      "url": ""
-    },
-    {
-      "id": "ocds-ec9k95-20187784",
-      "title": "Acquisition d’armoires chauffantes mobile",
-      "buyer": "Société du Centre des congrès de Québec",
-      "region": "",
-      "sector": "Autres",
-      "deadline": "2026-12-21",
-      "url": ""
-    },
-    {
-      "id": "ocds-ec9k95-20187842",
-      "title": "Fourniture de produits d'aqueduc et d'égout",
-      "buyer": "Ville de Maniwaki.",
-      "region": "",
-      "sector": "Autres",
-      "deadline": "2026-12-21",
-      "url": ""
-    },
-    {
-      "id": "ocds-ec9k95-20188119",
-      "title": "Acquisition d'équipement pour le programme de Soudage FP",
-      "buyer": "Commission Scolaire Eastern Townships",
-      "region": "",
-      "sector": "Autres",
-      "deadline": "2026-12-21",
-      "url": ""
-    },
-    {
-      "id": "ocds-ec9k95-20188168",
-      "title": "Acquisition de panneaux muraux pour le NM Didace-Guévremont",
-      "buyer": "Société des traversiers du Québec",
-      "region": "",
-      "sector": "Autres",
-      "deadline": "2026-12-21",
-      "url": ""
-    },
-    {
-      "id": "ocds-ec9k95-20188253",
-      "title": "ÉDIFICE CENTENAIRE DE LA MRC D’ARGENTEUIL - TRAVAUX DIVERS ET ENTRETIEN",
-      "buyer": "MRC d'Argenteuil",
-      "region": "",
-      "sector": "Construction",
-      "deadline": "2026-12-21",
-      "url": ""
-    },
-    {
-      "id": "ocds-ec9k95-20185446",
-      "title": "Acquisition d'enveloppes d’expédition en papier Kraft (ENV-51.K)",
-      "buyer": "Revenu Québec",
-      "region": "",
-      "sector": "Autres",
-      "deadline": "2026-12-21",
-      "url": ""
-    },
-    {
-      "id": "ocds-ec9k95-20186003",
-      "title": "Fourniture sur demande de vêtements de protection individuelle et tout autre vêtement de spécialité",
-      "buyer": "Hydro-Québec.",
-      "region": "",
-      "sector": "Autres",
-      "deadline": "2026-12-21",
-      "url": ""
-    },
-    {
-      "id": "ocds-ec9k95-20186027",
-      "title": "Fourniture des biens et des services connexes liés à la solution de sécurisation des installations",
-      "buyer": "Hydro-Québec.",
-      "region": "",
-      "sector": "Services",
-      "deadline": "2026-12-21",
-      "url": ""
-    },
-    {
-      "id": "ocds-ec9k95-20186083",
-      "title": "Solution de gestion des services alimentaires",
-      "buyer": "Hydro-Québec.",
-      "region": "",
-      "sector": "Services",
-      "deadline": "2026-12-21",
-      "url": ""
-    },
-    {
-      "id": "ocds-ec9k95-20184039",
-      "title": "Tonte de gazon des parcs et espaces verts 2027-2028",
-      "buyer": "Ville de Mont-Royal.",
-      "region": "",
-      "sector": "Autres",
-      "deadline": "2026-12-21",
-      "url": ""
-    },
     {
       "id": "ocds-ec9k95-20177009",
       "title": "Acquisition d’analyseurs d’immunohématologie automatisés pour banque de sang",
@@ -579,6 +147,15 @@
       "url": ""
     },
     {
+      "id": "ocds-ec9k95-20186022",
+      "title": "Services de coaching, développement animation et facilitation des gestionnaires",
+      "buyer": "Hydro-Québec.",
+      "region": "",
+      "sector": "Services",
+      "deadline": "2026-12-22",
+      "url": ""
+    },
+    {
       "id": "ocds-ec9k95-20186199",
       "title": "Services professionnels en architecture et ingénierie pour la réalisation d’un programme fonctionnel et technique pour le réaménagement de la bibliothèque Robert-Lussier.",
       "buyer": "Ville de Repentigny.",
@@ -627,6 +204,15 @@
       "id": "ocds-ec9k95-20187371",
       "title": "CSC-24-015 - Aménagement d’une salle pour accueillir 13 chariots au CHSLD Sainte-Croix",
       "buyer": "Santé Québec Montérégie-Centre  ",
+      "region": "",
+      "sector": "Autres",
+      "deadline": "2026-12-22",
+      "url": ""
+    },
+    {
+      "id": "ocds-ec9k95-20187661",
+      "title": "Acquisition de licences en abonnement Netbackup",
+      "buyer": "Revenu Québec",
       "region": "",
       "sector": "Autres",
       "deadline": "2026-12-22",
@@ -894,6 +480,15 @@
       "url": ""
     },
     {
+      "id": "ocds-ec9k95-20186583",
+      "title": "Viandes diverses",
+      "buyer": "Santé Québec - Institut universitaire de cardiologie et de pneumologie de Québec-Université Laval",
+      "region": "",
+      "sector": "Autres",
+      "deadline": "2026-12-29",
+      "url": ""
+    },
+    {
       "id": "ocds-ec9k95-20187059",
       "title": "Service de déménagement",
       "buyer": "Santé Québec Laurentides",
@@ -939,6 +534,15 @@
       "url": ""
     },
     {
+      "id": "ocds-ec9k95-20174354",
+      "title": "Services d'entretien ménager et de conciergerie des bâtiments municipaux",
+      "buyer": "Ville de Saint-Jean-sur-Richelieu.",
+      "region": "",
+      "sector": "Construction",
+      "deadline": "2027-01-05",
+      "url": ""
+    },
+    {
       "id": "ocds-ec9k95-20180804",
       "title": "ACQUISITION SUR DEMANDE DE PAPIERS FINS, CARTONS ET AUTRES PRODUITS DE PAPETERIE",
       "buyer": "Commission des normes, de l'équité, de la santé et de la sécurité du travail",
@@ -953,6 +557,15 @@
       "buyer": "Loto-Québec .",
       "region": "",
       "sector": "Services",
+      "deadline": "2027-01-05",
+      "url": ""
+    },
+    {
+      "id": "ocds-ec9k95-20183074",
+      "title": "Acquisition et travaux d'installation de garde-corps à divers ouvrages d'assainissement",
+      "buyer": "Ville de Saint-Jean-sur-Richelieu.",
+      "region": "",
+      "sector": "Construction",
       "deadline": "2027-01-05",
       "url": ""
     },
@@ -1371,6 +984,15 @@
       "url": ""
     },
     {
+      "id": "ocds-ec9k95-20186179",
+      "title": "Achat d'un bateau d'excursion en mer",
+      "buyer": "Ville de Rimouski.",
+      "region": "",
+      "sector": "Autres",
+      "deadline": "2027-01-06",
+      "url": ""
+    },
+    {
       "id": "ocds-ec9k95-20187052",
       "title": "Remplacement de cuve et aménagement de conciergerie dans 12 écoles (28 cuves)",
       "buyer": "Centre de services scolaire des Hautes-Rivières",
@@ -1713,6 +1335,15 @@
       "url": ""
     },
     {
+      "id": "ocds-ec9k95-20183872",
+      "title": "Mobilier de chambre en CHSLD",
+      "buyer": "Santé Québec Bas-Saint-Laurent",
+      "region": "",
+      "sector": "Autres",
+      "deadline": "2027-01-07",
+      "url": ""
+    },
+    {
       "id": "ocds-ec9k95-20183987",
       "title": "6603-27-HA01 - Effectuer la surveillance des travaux de reconstruction de l'autoroute 20 Ouest (Chaudière-Appalaches).",
       "buyer": "Ministère des Transports et de la Mobilité durable (Direction générale de la gestion contractuelle)",
@@ -1869,6 +1500,15 @@
       "id": "ocds-ec9k95-20186070",
       "title": "26195-A Acquisition d’un système de préconcentration pour canisters avec formation avancée axée sur les applications",
       "buyer": "Ministère de l’Environnement, de la Lutte contre les changements climatiques, de la Protection de la biodiversité, de la Faune et des Parcs",
+      "region": "",
+      "sector": "Autres",
+      "deadline": "2027-01-07",
+      "url": ""
+    },
+    {
+      "id": "ocds-ec9k95-20186104",
+      "title": "Fourniture d'équipement de soudage et coupage pour un centre de formation professionnel",
+      "buyer": "Centre de services scolaire du Val-des-Cerfs.",
       "region": "",
       "sector": "Autres",
       "deadline": "2027-01-07",
@@ -2375,6 +2015,15 @@
       "buyer": "Santé Québec Lanaudière",
       "region": "",
       "sector": "Électricité",
+      "deadline": "2027-01-07",
+      "url": ""
+    },
+    {
+      "id": "ocds-ec9k95-20186721",
+      "title": "Acquisition de camions châssis légers à cabine allongée",
+      "buyer": "Ville de Québec",
+      "region": "",
+      "sector": "Autres",
       "deadline": "2027-01-07",
       "url": ""
     },
@@ -3396,6 +3045,15 @@
       "url": ""
     },
     {
+      "id": "ocds-ec9k95-20180104",
+      "title": "PRODUITS LAITIERS",
+      "buyer": "Centre d'acquisitions gouvernementales",
+      "region": "",
+      "sector": "Autres",
+      "deadline": "2027-01-11",
+      "url": ""
+    },
+    {
       "id": "ocds-ec9k95-20181565",
       "title": "2502-24-FA05 - Préparation des études d'avant-projets, des plans et devis pour la réhabilitation et le resurfaçage de la route 337 entre l'A-25 et la rue Rodrique et la réfection du ponceau 62519 sur le chemin du Coteau à Terrebonne.",
       "buyer": "Ministère des Transports et de la Mobilité durable (Direction générale de la gestion contractuelle)",
@@ -3477,6 +3135,15 @@
       "url": ""
     },
     {
+      "id": "ocds-ec9k95-20184440",
+      "title": "Cellule de criblage à haut contenu/high content screening work cell",
+      "buyer": "Université McGill",
+      "region": "",
+      "sector": "Autres",
+      "deadline": "2027-01-11",
+      "url": ""
+    },
+    {
       "id": "ocds-ec9k95-20185028",
       "title": "Remplacement du système de climatisation du bloc M",
       "buyer": "CEGEP de Saint-Hyacinthe",
@@ -3543,6 +3210,15 @@
       "id": "ocds-ec9k95-20185808",
       "title": "Services professionnels - Plans et devis – Implantation de deux bassins de rétention secteur de la Baie",
       "buyer": "Ville de Salaberry-de-Valleyfield",
+      "region": "",
+      "sector": "Services",
+      "deadline": "2027-01-11",
+      "url": ""
+    },
+    {
+      "id": "ocds-ec9k95-20186651",
+      "title": "Services professionnels d'une équipe multidisciplinaire visant l'élaboration d'un programme fonctionnel et technique pour le nouveau dépôt d'autobus",
+      "buyer": "Société de transport de Lévis",
       "region": "",
       "sector": "Services",
       "deadline": "2027-01-11",
@@ -6204,6 +5880,15 @@
       "url": ""
     },
     {
+      "id": "ocds-ec9k95-20186108",
+      "title": "Connectivité intersites",
+      "buyer": "Hydro-Québec.",
+      "region": "",
+      "sector": "Autres",
+      "deadline": "2027-01-14",
+      "url": ""
+    },
+    {
       "id": "ocds-ec9k95-20186110",
       "title": "2509-27-AR01 - Contrat à commandes pour l’acquisition d'enrobés bitumineux chauds et tièdes en vrac 2027-2028 (Diverses régions)",
       "buyer": "Ministère des Transports et de la Mobilité durable (Direction générale de la gestion contractuelle)",
@@ -7080,6 +6765,24 @@
       "id": "ocds-ec9k95-20185838",
       "title": "Services de Collecte et de Transport des Déchets, des Matières organiques, des encombrants, des arbres de Noël et des Conteneurs roll-off - Contrat de 2 ans (1er avril 2027 au 31 mars 2029) avec 3 ans d'option (2030-2032)",
       "buyer": "Ville de Pointe-Claire.",
+      "region": "",
+      "sector": "Services",
+      "deadline": "2027-01-15",
+      "url": ""
+    },
+    {
+      "id": "ocds-ec9k95-20186017",
+      "title": "Revue indépendantes passage de portes",
+      "buyer": "Hydro-Québec.",
+      "region": "",
+      "sector": "Autres",
+      "deadline": "2027-01-15",
+      "url": ""
+    },
+    {
+      "id": "ocds-ec9k95-20186019",
+      "title": "Fourniture de matériels, accessoires de levage et services connexes",
+      "buyer": "Hydro-Québec.",
       "region": "",
       "sector": "Services",
       "deadline": "2027-01-15",
@@ -11220,6 +10923,15 @@
       "id": "ocds-ec9k95-20190770",
       "title": "Remplacement de fenêtres et d’une unité de ventilation - CFP Lachine, édifice de la Rive",
       "buyer": "Centre de services scolaire Marguerite-Bourgeoys",
+      "region": "",
+      "sector": "Autres",
+      "deadline": "2027-02-04",
+      "url": ""
+    },
+    {
+      "id": "ocds-ec9k95-20184147",
+      "title": "Acquisition et installation d’étagères d’entreposage, palettiers et cabinets avec comptoirs.",
+      "buyer": "Société de transport de Laval",
       "region": "",
       "sector": "Autres",
       "deadline": "2027-02-04",
