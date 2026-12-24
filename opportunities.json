@@ -1,61 +1,7 @@
 {
-  "updated": "2026-12-23",
+  "updated": "2026-12-24",
   "source": "Données Québec / SEAO",
   "items": [
-    {
-      "id": "ocds-ec9k95-20183900",
-      "title": "Rehaussement du support pour les serveurs DELL",
-      "buyer": "Santé Québec – Centre hospitalier de l’Université de Montréal",
-      "region": "",
-      "sector": "Autres",
-      "deadline": "2026-12-23",
-      "url": ""
-    },
-    {
-      "id": "ocds-ec9k95-20185238",
-      "title": "Ventilateurs soins critiques",
-      "buyer": "Santé Québec Estrie - Centre hospitalier universitaire de Sherbrooke",
-      "region": "",
-      "sector": "Autres",
-      "deadline": "2026-12-23",
-      "url": ""
-    },
-    {
-      "id": "ocds-ec9k95-20186886",
-      "title": "Équipements de Hockey 27-32",
-      "buyer": "Université du Québec à Trois-Rivières",
-      "region": "",
-      "sector": "Autres",
-      "deadline": "2026-12-23",
-      "url": ""
-    },
-    {
-      "id": "ocds-ec9k95-20189164",
-      "title": "Microtome",
-      "buyer": "Centre d'acquisitions gouvernementales",
-      "region": "",
-      "sector": "Autres",
-      "deadline": "2026-12-23",
-      "url": ""
-    },
-    {
-      "id": "ocds-ec9k95-20187552",
-      "title": "Écocentres mobiles",
-      "buyer": "Municipalité de Cantley.",
-      "region": "",
-      "sector": "Autres",
-      "deadline": "2026-12-23",
-      "url": ""
-    },
-    {
-      "id": "ocds-ec9k95-20185304",
-      "title": "Appareils de captation thyroïdienne",
-      "buyer": "Santé Québec Estrie - Centre hospitalier universitaire de Sherbrooke",
-      "region": "",
-      "sector": "Autres",
-      "deadline": "2026-12-23",
-      "url": ""
-    },
     {
       "id": "ocds-ec9k95-20181675",
       "title": "Remplacement de la solution d'entreprise DHCP et de gestion des adresses IP (IPAM/DDI) du CUSM",
@@ -5840,6 +5786,15 @@
       "buyer": "Ville de Beloeil",
       "region": "",
       "sector": "Services",
+      "deadline": "2027-01-14",
+      "url": ""
+    },
+    {
+      "id": "ocds-ec9k95-20189164",
+      "title": "Microtome",
+      "buyer": "Centre d'acquisitions gouvernementales",
+      "region": "",
+      "sector": "Autres",
       "deadline": "2027-01-14",
       "url": ""
     },
