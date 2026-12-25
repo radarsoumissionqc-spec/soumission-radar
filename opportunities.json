@@ -1,16 +1,7 @@
 {
-  "updated": "2026-12-24",
+  "updated": "2026-12-25",
   "source": "Données Québec / SEAO",
   "items": [
-    {
-      "id": "ocds-ec9k95-20181675",
-      "title": "Remplacement de la solution d'entreprise DHCP et de gestion des adresses IP (IPAM/DDI) du CUSM",
-      "buyer": "Santé Québec - Centre universitaire de santé McGill",
-      "region": "",
-      "sector": "Autres",
-      "deadline": "2026-12-24",
-      "url": ""
-    },
     {
       "id": "ocds-ec9k95-20184642",
       "title": "Acquisition d'équipements et de parc de vidéoscopes en gastro-entérologie",
