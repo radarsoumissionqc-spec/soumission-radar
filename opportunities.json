@@ -1,34 +1,7 @@
 {
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "source": "Données Québec / SEAO",
   "items": [
-    {
-      "id": "ocds-ec9k95-20186569",
-      "title": "Colorateurs et monteurs de lames histologiques",
-      "buyer": "Santé Québec Laval",
-      "region": "",
-      "sector": "Autres",
-      "deadline": "2026-12-28",
-      "url": ""
-    },
-    {
-      "id": "ocds-ec9k95-20184642",
-      "title": "Acquisition d'équipements et de parc de vidéoscopes en gastro-entérologie",
-      "buyer": "Santé Québec Ouest de l'ile de Montréal-Universitaire",
-      "region": "",
-      "sector": "Autres",
-      "deadline": "2026-12-28",
-      "url": ""
-    },
-    {
-      "id": "ocds-ec9k95-20186720",
-      "title": "Service d’extermination et de gestion parasitaire Pour Santé Québec de l’Ouest de l’île de Montréal - Universitaire",
-      "buyer": "Santé Québec Ouest de l'ile de Montréal-Universitaire",
-      "region": "",
-      "sector": "Services",
-      "deadline": "2026-12-28",
-      "url": ""
-    },
     {
       "id": "ocds-ec9k95-20187059",
       "title": "Service de déménagement",
@@ -2022,6 +1995,15 @@
       "id": "ocds-ec9k95-20185995",
       "title": "24-002 CFI JELF Feb 2025, Araujo (pavillon de musique Strathcona)",
       "buyer": "Université McGill",
+      "region": "",
+      "sector": "Autres",
+      "deadline": "2027-01-08",
+      "url": ""
+    },
+    {
+      "id": "ocds-ec9k95-20186569",
+      "title": "Colorateurs et monteurs de lames histologiques",
+      "buyer": "Santé Québec Laval",
       "region": "",
       "sector": "Autres",
       "deadline": "2027-01-08",
