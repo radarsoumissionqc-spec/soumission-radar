@@ -1,34 +1,7 @@
 {
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "source": "Données Québec / SEAO",
   "items": [
-    {
-      "id": "ocds-ec9k95-20187059",
-      "title": "Service de déménagement",
-      "buyer": "Santé Québec Laurentides",
-      "region": "",
-      "sector": "Services",
-      "deadline": "2026-12-29",
-      "url": ""
-    },
-    {
-      "id": "ocds-ec9k95-20185385",
-      "title": "TRAVAUX D’ENFOUISSEMENT DE DÉBRIS DE DÉMOLITION DANS LA CELLULE 6 - 451, RUE VICTORIA, DU SITE INDUSTRIEL DE L’ANCIENNE USINE DE PÂTE KRAFT À THURSO, QUÉBEC",
-      "buyer": "Investissement Québec.",
-      "region": "",
-      "sector": "Construction",
-      "deadline": "2026-12-29",
-      "url": ""
-    },
-    {
-      "id": "ocds-ec9k95-20186583",
-      "title": "Viandes diverses",
-      "buyer": "Santé Québec - Institut universitaire de cardiologie et de pneumologie de Québec-Université Laval",
-      "region": "",
-      "sector": "Autres",
-      "deadline": "2026-12-29",
-      "url": ""
-    },
     {
       "id": "ocds-ec9k95-20183164",
       "title": "Location de pompes mobiles",
@@ -2145,6 +2118,15 @@
       "url": ""
     },
     {
+      "id": "ocds-ec9k95-20185385",
+      "title": "TRAVAUX D’ENFOUISSEMENT DE DÉBRIS DE DÉMOLITION DANS LA CELLULE 6 - 451, RUE VICTORIA, DU SITE INDUSTRIEL DE L’ANCIENNE USINE DE PÂTE KRAFT À THURSO, QUÉBEC",
+      "buyer": "Investissement Québec.",
+      "region": "",
+      "sector": "Construction",
+      "deadline": "2027-01-08",
+      "url": ""
+    },
+    {
       "id": "ocds-ec9k95-20185571",
       "title": "9001-26-0002 - Reconstruction du ponceau 5436-0 sur la route 243 (Canton de Potton)",
       "buyer": "Ministère des Transports et de la Mobilité durable (Direction générale de la gestion contractuelle)",
@@ -3221,6 +3203,15 @@
       "buyer": "Ville de Montréal - Arrondissement Le Plateau-Mont-Royal",
       "region": "",
       "sector": "Construction",
+      "deadline": "2027-01-12",
+      "url": ""
+    },
+    {
+      "id": "ocds-ec9k95-20187059",
+      "title": "Service de déménagement",
+      "buyer": "Santé Québec Laurentides",
+      "region": "",
+      "sector": "Services",
       "deadline": "2027-01-12",
       "url": ""
     },
